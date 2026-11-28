@@ -76,6 +76,16 @@ tokenizer = BPETokenizer(vocab_size=50, word_list=corpus)   # trains on creation
 print(tokenizer.tokenize_sentence("the dog was lazy but still quick"))
 ```
 
+## Tests
+
+```bash
+python -m unittest
+```
+
+The tests use only the standard library. They check that the class works when
+imported, that each training word ends up as a single token, and that unseen
+characters become `<UNK>`.
+
 ## Methods at a glance
 
 | Method | What it does |

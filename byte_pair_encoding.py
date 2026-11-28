@@ -14,7 +14,7 @@ class BPETokenizer:
     def initialize_vocabulary(self):
         vocabulary = defaultdict(int)
         charset = set()
-        for word in word_list:
+        for word in self.word_list:
             word_with_marker = self.marker + word
             characters = list(word_with_marker)
             charset.update(characters)
